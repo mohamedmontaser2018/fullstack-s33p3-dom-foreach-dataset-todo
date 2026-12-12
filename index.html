@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM part 3 – forEach, dataset & To Do list</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container mt-12">
+    <div class="row">
+      <div class="md:col-10 m-auto">
+        <h2 id="demo">Lorem ipsum dolor sit amet.</h2>
+
+        <!-- step 1: one handler per id -->
+        <button id="red" class="btn-solid theme-danger">Red</button>
+        <button id="blue" class="btn-solid theme-primary">Blue</button>
+        <button id="yellow" class="btn-solid theme-warning">Yellow</button>
+        <hr>
+        <!-- step 2: data-* attributes, read with item.dataset.color / item.dataset.location -->
+        <button class="btn-outline theme-danger" data-color="red" data-location="center">color1</button>
+        <button class="btn-outline theme-primary" data-color="blue" data-location="left">color2</button>
+        <button class="btn-outline theme-warning" data-color="goldenrod" data-location="right">color3</button>
+      </div>
+    </div>
+
+    <!-- step 3: To Do list -->
+    <div class="row mt-12">
+      <div class="md:col-10 m-auto">
+        <h3 class="text-center">To Do List</h3>
+        <form id="myForm">
+          <input id="works" type="text" class="form-control my-5" placeholder="Enter Your Works">
+          <input type="submit" value="Enter" class="btn-solid theme-accent d-block w-100">
+        </form>
+        <ul id="result" class="list-unstyled mt-5"></ul>
+      </div>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
